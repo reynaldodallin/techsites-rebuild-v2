@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechSites A.I — Professional Websites Built in Minutes</title>
+  <meta name="description" content="Premium web design agency powered by AI. 150+ professional templates, lightning-fast delivery, Cloudflare-hosted. Starter from $299 setup + $49/mo.">
+  <meta property="og:title" content="TechSites A.I — Professional Websites Built in Minutes">
+  <meta property="og:description" content="Premium web design agency. 150+ templates, AI-powered, Cloudflare-hosted.">
+  <meta property="og:type" content="website">
+  <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700,800&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./base.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- ═══ HEADER ═══ -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="./" class="header__logo" aria-label="TechSites A.I Home">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="28" height="28" rx="6" stroke="currentColor" stroke-width="2"/>
+          <path d="M8 10h16M8 10v4l6 4-6 4v0" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="22" cy="22" r="3" fill="var(--color-primary)" opacity="0.7"/>
+        </svg>
+        <span class="header__logo-text">Tech<span>Sites</span>.ai</span>
+      </a>
+
+      <nav class="header__nav" id="mainNav">
+        <a href="./">Home</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="process.html">Process</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="theme-toggle" data-theme-toggle aria-label="Toggle theme">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="pricing.html" class="btn btn--primary">Get Started</a>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Drawer -->
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <button class="mobile-nav__close" aria-label="Close menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <a href="./">Home</a>
+    <a href="services.html">Services</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="process.html">Process</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="contact.html">Contact</a>
+    <a class="btn btn--primary" href="pricing.html" style="margin-top: var(--space-4); text-align:center;">Get Started</a>
+  </nav>
+  <div class="mobile-backdrop" aria-hidden="true"></div>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero section">
+    <div class="hero__grid-bg"></div>
+    <div class="hero__glow"></div>
+    <div class="container hero__content" data-animate>
+      <div class="hero__badge">
+        <span class="hero__badge-dot"></span>
+        Accepting new clients for April
+      </div>
+      <h1 class="hero__title">
+        Professional Websites<br>
+        <span class="hero__title-gradient">Built in Minutes</span>
+      </h1>
+      <p class="hero__subtitle">
+        We design, build, and host stunning websites for your business.
+        150+ premium templates. AI-powered delivery. Global CDN hosting.
+        Your site goes live before your coffee gets cold.
+      </p>
+      <div class="hero__cta-group">
+        <a href="pricing.html" class="btn btn--primary btn--large">See Pricing</a>
+        <a href="portfolio.html" class="btn btn--outline btn--large">View Portfolio</a>
+      </div>
+      <div class="hero__stats">
+        <div class="hero__stat">
+          <div class="hero__stat-number">150+</div>
+          <div class="hero__stat-label">Templates</div>
+        </div>
+        <div class="hero__stat">
+          <div class="hero__stat-number">24h</div>
+          <div class="hero__stat-label">Delivery</div>
+        </div>
+        <div class="hero__stat">
+          <div class="hero__stat-number">99.9%</div>
+          <div class="hero__stat-label">Uptime</div>
+        </div>
+        <div class="hero__stat">
+          <div class="hero__stat-number">Global</div>
+          <div class="hero__stat-label">CDN Hosting</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SERVICES PREVIEW ═══ -->
+  <section class="section">
+    <div class="container">
+      <div class="section--center" data-animate>
+        <p class="section__label">What We Do</p>
+        <h2 class="section__title">Everything Your Business Needs Online</h2>
+        <p class="section__subtitle">From a single landing page to a full digital ecosystem with SEO, content, and automated outreach.</p>
+      </div>
+
+      <div class="services__grid" style="margin-top: var(--space-10);">
+        <div class="service-card" data-animate>
+          <div class="service-card__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+          </div>
+          <h3 class="service-card__title">Website Design & Build</h3>
+          <p class="service-card__desc">Premium, responsive websites built from our library of 150+ professional templates. Customized to your brand, deployed on global CDN.</p>
+          <ul class="service-card__features" role="list">
+            <li>150+ industry-specific templates</li>
+            <li>Mobile-first responsive design</li>
+            <li>Custom branding & colors</li>
+            <li>Cloudflare global hosting</li>
+          </ul>
+        </div>
+
+        <div class="service-card" data-animate>
+          <div class="service-card__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+          </div>
+          <h3 class="service-card__title">SEO Content & Audit</h3>
+          <p class="service-card__desc">AI-powered content generation and SEO audits that actually improve rankings. 6 content types, WordPress integration, multi-language.</p>
+          <ul class="service-card__features" role="list">
+            <li>AI-generated SEO articles</li>
+            <li>Technical SEO audit</li>
+            <li>WordPress auto-publish</li>
+            <li>English & Portuguese</li>
+          </ul>
+        </div>
+
+        <div class="service-card" data-animate>
+          <div class="service-card__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3 class="service-card__title">Marketing & Outreach</h3>
+          <p class="service-card__desc">Automated marketing campaigns, lead generation, email sequences, and WhatsApp outreach to grow your customer base.</p>
+          <ul class="service-card__features" role="list">
+            <li>Automated lead generation</li>
+            <li>Email & WhatsApp campaigns</li>
+            <li>Follow-up sequences</li>
+            <li>Performance analytics</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: var(--space-10);" data-animate>
+        <a href="services.html" class="btn btn--outline">Learn More About Our Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PORTFOLIO PREVIEW ═══ -->
+  <section class="section" style="background: var(--color-surface-offset);">
+    <div class="container">
+      <div class="section--center" data-animate>
+        <p class="section__label">Portfolio</p>
+        <h2 class="section__title">Templates for Every Industry</h2>
+        <p class="section__subtitle">150+ professionally designed templates ready to customize for your business.</p>
+      </div>
+
+      <div class="portfolio__grid" style="margin-top: var(--space-10);">
+        <div class="portfolio-card" data-animate>
+          <div class="portfolio-card__preview">
+            <img src="./images/portfolio-coffee.jpg" alt="Coffee shop website template" loading="lazy">
+            <div class="portfolio-card__overlay">
+              <a href="https://techsites.ai/coffee" target="_blank" class="btn btn--primary">View Demo</a>
+            </div>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__meta">
+              <div class="portfolio-card__niche">Food & Hospitality</div>
+              <span class="badge badge--live">Live Demo</span>
+            </div>
+            <div class="portfolio-card__name">Coffee & Cafe</div>
+            <div class="portfolio-card__tag">9 templates available</div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-animate>
+          <div class="portfolio-card__preview">
+            <img src="./images/portfolio-dentist.jpg" alt="Dental clinic website template" loading="lazy">
+            <div class="portfolio-card__overlay">
+              <a href="https://techsites.ai/dentist" target="_blank" class="btn btn--primary">View Demo</a>
+            </div>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__meta">
+              <div class="portfolio-card__niche">Health & Medical</div>
+              <span class="badge badge--live">Live Demo</span>
+            </div>
+            <div class="portfolio-card__name">Dental & Medical</div>
+            <div class="portfolio-card__tag">10 templates available</div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-animate>
+          <div class="portfolio-card__preview">
+            <img src="./images/portfolio-agency.jpg" alt="Digital agency website template" loading="lazy">
+            <div class="portfolio-card__overlay">
+              <a href="https://techsites.ai/agency" target="_blank" class="btn btn--primary">View Demo</a>
+            </div>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__meta">
+              <div class="portfolio-card__niche">Agency & Digital</div>
+              <span class="badge badge--live">Live Demo</span>
+            </div>
+            <div class="portfolio-card__name">Digital Agency</div>
+            <div class="portfolio-card__tag">32 templates available</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: var(--space-10);" data-animate>
+        <a href="portfolio.html" class="btn btn--primary btn--large">Browse All Templates</a>
+        <p style="font-size: var(--text-xs); color: var(--color-text-muted); margin-top: var(--space-3);">
+          Plus: Law, Education, E-Commerce, Insurance, Consulting, Photography, Events, Travel & 50+ more niches.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PROCESS PREVIEW ═══ -->
+  <section class="section">
+    <div class="container">
+      <div data-animate>
+        <p class="section__label">How It Works</p>
+        <h2 class="section__title">From Brief to Live in 24 Hours</h2>
+        <p class="section__subtitle">Our streamlined process gets your professional website online fast, without sacrificing quality.</p>
+      </div>
+
+      <div class="process__steps">
+        <div class="process-step" data-animate>
+          <h3 class="process-step__title">Choose Your Template</h3>
+          <p class="process-step__desc">Browse our portfolio of 150+ templates. Pick the one that matches your industry and style.</p>
+        </div>
+        <div class="process-step" data-animate>
+          <h3 class="process-step__title">Customize & Brand</h3>
+          <p class="process-step__desc">Send us your logo, colors, text, and photos. We customize every detail to match your brand.</p>
+        </div>
+        <div class="process-step" data-animate>
+          <h3 class="process-step__title">Review & Launch</h3>
+          <p class="process-step__desc">You review the site, request changes, and we deploy to our global CDN with SSL.</p>
+        </div>
+        <div class="process-step" data-animate>
+          <h3 class="process-step__title">Grow & Optimize</h3>
+          <p class="process-step__desc">Optional SEO content, marketing campaigns, and ongoing support to drive traffic.</p>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: var(--space-10);" data-animate>
+        <a href="process.html" class="btn btn--outline">See Full Process</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PRICING PREVIEW ═══ -->
+  <section class="section" style="background: var(--color-surface-offset);">
+    <div class="container">
+      <div class="section--center" data-animate>
+        <p class="section__label">Pricing</p>
+        <h2 class="section__title">Pricing That Makes Sense</h2>
+        <p class="section__subtitle">Professional setup fee + low monthly hosting. No hidden costs, cancel anytime.</p>
+      </div>
+
+      <div class="pricing__grid pricing__grid--compact" style="margin-top: var(--space-10);">
+
+        <!-- Starter -->
+        <div class="pricing-card pricing-card--mini" data-animate>
+          <h3 class="pricing-card__name">Starter</h3>
+          <div class="pricing-card__price" style="font-size: var(--text-xl);">$299</div>
+          <div class="pricing-card__price-monthly" style="font-size: var(--text-base);">+ $49<span style="font-size: 0.75em; font-weight: 500;">/month</span></div>
+          <div class="pricing-card__price-note">One-time setup fee</div>
+          <a href="pricing.html" class="btn btn--outline" style="width: 100%; margin-top: auto;">See Details</a>
+        </div>
+
+        <!-- Pro (highlighted) -->
+        <div class="pricing-card pricing-card--featured pricing-card--mini" data-animate>
+          <h3 class="pricing-card__name">Pro</h3>
+          <div class="pricing-card__price" style="font-size: var(--text-xl);">$549</div>
+          <div class="pricing-card__price-monthly" style="font-size: var(--text-base);">+ $99<span style="font-size: 0.75em; font-weight: 500;">/month</span></div>
+          <div class="pricing-card__price-note">One-time setup fee</div>
+          <a href="pricing.html" class="btn btn--primary" style="width: 100%; margin-top: auto;">See Details</a>
+        </div>
+
+        <!-- Growth -->
+        <div class="pricing-card pricing-card--mini" data-animate>
+          <h3 class="pricing-card__name">Growth</h3>
+          <div class="pricing-card__price" style="font-size: var(--text-xl);">$799</div>
+          <div class="pricing-card__price-monthly" style="font-size: var(--text-base);">+ $199<span style="font-size: 0.75em; font-weight: 500;">/month</span></div>
+          <div class="pricing-card__price-note">One-time setup fee</div>
+          <a href="pricing.html" class="btn btn--outline" style="width: 100%; margin-top: auto;">See Details</a>
+        </div>
+
+      </div>
+
+      <div style="text-align: center; margin-top: var(--space-8);" data-animate>
+        <a href="pricing.html" style="font-size: var(--text-sm); color: var(--color-primary); text-decoration: none; font-weight: 600;">View full pricing &amp; features →</a>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ═══ TESTIMONIALS ═══ -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section--center" data-animate>
+        <p class="section__label">Testimonials</p>
+        <h2 class="section__title">Trusted by Businesses Across the US</h2>
+        <p class="section__subtitle">Real results from real clients — delivered fast.</p>
+      </div>
+
+      <div class="testimonials__grid" style="margin-top: var(--space-10);">
+
+        <!-- Card 1 — Blue -->
+        <div class="testimonial-card testimonial-card--blue" data-animate>
+          <div class="testimonial-card__quote">&#8220;</div>
+          <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-card__text">Our new website went live in less than 24 hours. We started getting online orders the same week. Best investment we made this year.</p>
+          <div class="testimonial-card__divider"></div>
+          <div class="testimonial-card__footer">
+            <div class="testimonial-card__avatar testimonial-card__avatar--blue">SJ</div>
+            <div>
+              <div class="testimonial-card__name">Sarah Johnson</div>
+              <div class="testimonial-card__role">Owner &mdash; The Daily Grind Coffee Co., Austin TX</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 — Green -->
+        <div class="testimonial-card testimonial-card--green" data-animate>
+          <div class="testimonial-card__quote">&#8220;</div>
+          <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-card__text">Professional, fast, and the SEO work actually brought us new patients. We went from page 3 to page 1 on Google in 6 weeks.</p>
+          <div class="testimonial-card__divider"></div>
+          <div class="testimonial-card__footer">
+            <div class="testimonial-card__avatar testimonial-card__avatar--green">MT</div>
+            <div>
+              <div class="testimonial-card__name">Dr. Michael Torres</div>
+              <div class="testimonial-card__role">Director &mdash; Austin Family Dental</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 — Orange -->
+        <div class="testimonial-card testimonial-card--orange" data-animate>
+          <div class="testimonial-card__quote">&#8220;</div>
+          <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-card__text">I was skeptical about a website built so fast. But they delivered exactly what I wanted, and now 40% of our new leads come from the site.</p>
+          <div class="testimonial-card__divider"></div>
+          <div class="testimonial-card__footer">
+            <div class="testimonial-card__avatar testimonial-card__avatar--orange">CR</div>
+            <div>
+              <div class="testimonial-card__name">Carlos Rivera</div>
+              <div class="testimonial-card__role">CEO &mdash; Rivera Roofing &amp; Construction</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CTA ═══ -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-section" data-animate>
+        <h2 class="cta-section__title">Ready to Launch Your Site?</h2>
+        <p class="cta-section__text">
+          Choose a plan, send us your details, and your professional website will be live within 24 hours.
+        </p>
+        <div style="display: flex; gap: var(--space-4); justify-content: center; flex-wrap: wrap;">
+          <a href="contact.html" class="btn btn--primary btn--large">Contact Us</a>
+          <a href="pricing.html" class="btn btn--outline btn--large">View Pricing</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="./" class="header__logo" aria-label="TechSites A.I">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="28" height="28" rx="6" stroke="currentColor" stroke-width="2"/>
+              <path d="M8 10h16M8 10v4l6 4-6 4v0" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="22" cy="22" r="3" fill="var(--color-primary)" opacity="0.7"/>
+            </svg>
+            <span class="header__logo-text">Tech<span>Sites</span>.ai</span>
+          </a>
+          <p class="footer__brand-desc">Professional websites built with AI precision. 150+ templates, global hosting, delivered in 24 hours.</p>
+        </div>
+
+        <div class="footer__links">
+          <div class="footer__col">
+            <h4 class="footer__col-title">Services</h4>
+            <ul role="list">
+              <li><a href="services.html">Web Design</a></li>
+              <li><a href="services.html">SEO Content</a></li>
+              <li><a href="services.html">Marketing</a></li>
+              <li><a href="portfolio.html">Templates</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4 class="footer__col-title">Company</h4>
+            <ul role="list">
+              <li><a href="process.html">How It Works</a></li>
+              <li><a href="pricing.html">Pricing</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="https://hub.techsites.ai">Admin Panel</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4 class="footer__col-title">Products</h4>
+            <ul role="list">
+              <li><a href="https://seocontent.saas.tips" target="_blank" rel="noopener noreferrer">SEOContent.ai</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>&copy; 2026 TechSites A.I. All rights reserved.</span>
+        <span>Hosted on Cloudflare &middot; Powered by AI</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./shared.js"></script>
+</body>
+</html>

@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — TechSites A.I | 150+ Website Templates</title>
+  <meta name="description" content="Browse 150+ professional website templates for every industry. Coffee shops, medical, restaurants, real estate, agencies, and more.">
+  <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700,800&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./base.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- ═══ HEADER ═══ -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="./" class="header__logo" aria-label="TechSites A.I Home">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="28" height="28" rx="6" stroke="currentColor" stroke-width="2"/>
+          <path d="M8 10h16M8 10v4l6 4-6 4v0" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="22" cy="22" r="3" fill="var(--color-primary)" opacity="0.7"/>
+        </svg>
+        <span class="header__logo-text">Tech<span>Sites</span>.ai</span>
+      </a>
+      <nav class="header__nav" id="mainNav">
+        <a href="./">Home</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="process.html">Process</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header__actions">
+        <button class="theme-toggle" data-theme-toggle aria-label="Toggle theme">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="pricing.html" class="btn btn--primary">Get Started</a>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Drawer -->
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <button class="mobile-nav__close" aria-label="Close menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <a href="./">Home</a>
+    <a href="services.html">Services</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="process.html">Process</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="contact.html">Contact</a>
+    <a class="btn btn--primary" href="pricing.html" style="margin-top: var(--space-4); text-align:center;">Get Started</a>
+  </nav>
+  <div class="mobile-backdrop" aria-hidden="true"></div>
+
+  <!-- ═══ PAGE HERO ═══ -->
+  <section class="page-hero">
+    <div class="hero__grid-bg"></div>
+    <div class="hero__glow"></div>
+    <div class="container" data-animate>
+      <p class="section__label">Portfolio</p>
+      <h1 class="page-hero__title">Templates for<br><span class="hero__title-gradient">Every Industry</span></h1>
+      <p class="page-hero__subtitle">150+ professionally designed templates ready to customize. Browse by category, preview live demos, and find the perfect fit for your business.</p>
+    </div>
+  </section>
+
+  <!-- ═══ PORTFOLIO FILTERS + GRID ═══ -->
+  <section class="section" style="background: var(--color-surface-offset);">
+    <div class="container">
+
+      <!-- Filters -->
+      <div class="portfolio-filters" data-animate>
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="business">Business</button>
+        <button class="filter-btn" data-filter="health">Health & Medical</button>
+        <button class="filter-btn" data-filter="food">Food & Hospitality</button>
+        <button class="filter-btn" data-filter="realestate">Real Estate</button>
+        <button class="filter-btn" data-filter="agency">Agency & Digital</button>
+        <button class="filter-btn" data-filter="events">Events</button>
+        <button class="filter-btn" data-filter="portfolio">Portfolio & Personal</button>
+      </div>
+
+      <!-- Grid -->
+      <div class="portfolio__grid" id="portfolioGrid">
+
+        <!-- ═══ LIVE DEMOS ═══ -->
+
+        <!-- Coffee & Cafe -->
+        <div class="portfolio-card" data-category="food" data-animate>
+          <div class="portfolio-card__preview">
+            <img src="./images/portfolio-coffee.jpg" alt="Coffee shop website template" loading="lazy">
+            <div class="portfolio-card__overlay">
+              <a href="https://techsites.ai/coffee" target="_blank" rel="noopener noreferrer" class="btn btn--primary">View Demo</a>
+            </div>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__meta">
+              <div class="portfolio-card__niche">Food & Hospitality</div>
+              <span class="badge badge--live">Live Demo</span>
+            </div>
+            <div class="portfolio-card__name">Coffee & Cafe</div>
+            <div class="portfolio-card__tag">Central Coffee, Sweet Bread, Cafe, Cakes — 9 templates</div>
+          </div>
+        </div>
+
+        <!-- Dental & Medical -->
+        <div class="portfolio-card" data-category="health" data-animate>
+          <div class="portfolio-card__preview">
+            <img src="./images/portfolio-dentist.jpg" alt="Dental clinic website template" loading="lazy">
+            <div class="portfolio-card__overlay">
+              <a href="https://techsites.ai/dentist" target="_blank" rel="noopener noreferrer" class="btn btn--primary">View Demo</a>
+            </div>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__meta">
+              <div class="portfolio-card__niche">Health & Medical</div>
+              <span class="badge badge--live">Live Demo</span>
+            </div>
+            <div class="portfolio-card__name">Dental & Medical</div>
+            <div class="portfolio-card__tag">Dental, Medical, Hospital, Spa, Wellness — 10 templates</div>
+          </div>
+        </div>
+
+        <!-- Restaurant -->
+        <div class="portfolio-card" data-category="food" data-animate>
+          <div class="portfolio-card__preview">
+            <img src="./images/portfolio-restaurant.jpg" alt="Restaurant website template" loading="lazy">
+            <div class="portfolio-card__overlay">
+              <a href="https://techsites.ai/restaurant" target="_blank" rel="noopener noreferrer" class="btn btn--primary">View Demo</a>
+            </div>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__meta">
+              <div class="portfolio-card__niche">Food & Hospitality</div>
+              <span class="badge badge--live">Live Demo</span>
+            </div>
+            <div class="portfolio-card__name">Restaurant & Food</div>
+            <div class="portfolio-card__tag">Restaurant, Food Delivery, Food Shop — 9 templates</div>
+          </div>
+        </div>
+
+        <!-- Real Estate -->
+        <div class="portfolio-card" data-category="realestate" data-animate>
+          <div class="portfolio-card__preview">
+            <img src="./images/portfolio-realestate.jpg" alt="Real estate website template" loading="lazy">
+            <div class="portfolio-card__overlay">
+              <a href="https://techsites.ai/realestate" target="_blank" rel="noopener noreferrer" class="btn btn--primary">View Demo</a>
+            </div>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__meta">
+              <div class="portfolio-card__niche">Real Estate</div>
+              <span class="badge badge--live">Live Demo</span>
+            </div>
+            <div class="portfolio-card__name">Real Estate & Property</div>
+            <div class="portfolio-card__tag">Real Estate, Architecture, Interior Design — 8 templates</div>
+          </div>
+        </div>
+
+        <!-- Digital Agency -->
+        <div class="portfolio-card" data-category="agency" data-animate>
+          <div class="portfolio-card__preview">
+            <img src="./images/portfolio-agency.jpg" alt="Digital agency website template" loading="lazy">
+            <div class="portfolio-card__overlay">
+              <a href="https://techsites.ai/agency" target="_blank" rel="noopener noreferrer" class="btn btn--primary">View Demo</a>
+            </div>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__meta">
+              <div class="portfolio-card__niche">Agency & Digital</div>
+              <span class="badge badge--live">Live Demo</span>
+            </div>
+            <div class="portfolio-card__name">Digital Agency</div>
+            <div class="portfolio-card__tag">AI Agency, SEO, Corporate, Tech Startup — 32 templates</div>
+          </div>
+        </div>
+
+        <!-- ═══ COMING SOON ═══ -->
+
+        <!-- Law Firm -->
+        <div class="portfolio-card" data-category="business" data-animate>
+          <div class="portfolio-card__preview">
+            <img src="./images/portfolio-lawfirm.jpg" alt="Law firm website template" loading="lazy">
+            <div class="portfolio-card__overlay">
+              <span class="btn btn--outline" style="pointer-events:none; border-color: rgba(255,255,255,0.3); color: #fff;">Coming Soon</span>
+            </div>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__meta">
+              <div class="portfolio-card__niche">Business</div>
+              <span class="badge badge--coming-soon">Coming Soon</span>
+            </div>
+            <div class="portfolio-card__name">Law Firm & Legal</div>
+            <div class="portfolio-card__tag">Attorney, Legal Services, Notary — 6 templates</div>
+          </div>
+        </div>
+
+        <!-- Gym & Fitness -->
+        <div class="portfolio-card" data-category="health" data-animate>
+          <div class="portfolio-card__preview">
+            <img src="./images/portfolio-gym.jpg" alt="Gym website template" loading="lazy">
+            <div class="portfolio-card__overlay">
+              <span class="btn btn--outline" style="pointer-events:none; border-color: rgba(255,255,255,0.3); color: #fff;">Coming Soon</span>
+            </div>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__meta">
+              <div class="portfolio-card__niche">Health & Medical</div>
+              <span class="badge badge--coming-soon">Coming Soon</span>
+            </div>
+            <div class="portfolio-card__name">Gym & Fitness</div>
+            <div class="portfolio-card__tag">Gym, CrossFit, Yoga, Personal Trainer — 8 templates</div>
+          </div>
+        </div>
+
+        <!-- Hotel & Travel -->
+        <div class="portfolio-card" data-category="food" data-animate>
+          <div class="portfolio-card__preview">
+            <img src="./images/portfolio-hotel.jpg" alt="Hotel website template" loading="lazy">
+            <div class="portfolio-card__overlay">
+              <span class="btn btn--outline" style="pointer-events:none; border-color: rgba(255,255,255,0.3); color: #fff;">Coming Soon</span>
+            </div>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__meta">
+              <div class="portfolio-card__niche">Food & Hospitality</div>
+              <span class="badge badge--coming-soon">Coming Soon</span>
+            </div>
+            <div class="portfolio-card__name">Hotel & Travel</div>
+            <div class="portfolio-card__tag">Boutique Hotel, Resort, Travel Agency — 7 templates</div>
+          </div>
+        </div>
+
+        <!-- Wedding & Events -->
+        <div class="portfolio-card" data-category="events" data-animate>
+          <div class="portfolio-card__preview">
+            <img src="./images/portfolio-wedding.jpg" alt="Wedding planner website template" loading="lazy">
+            <div class="portfolio-card__overlay">
+              <span class="btn btn--outline" style="pointer-events:none; border-color: rgba(255,255,255,0.3); color: #fff;">Coming Soon</span>
+            </div>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__meta">
+              <div class="portfolio-card__niche">Events</div>
+              <span class="badge badge--coming-soon">Coming Soon</span>
+            </div>
+            <div class="portfolio-card__name">Wedding & Events</div>
+            <div class="portfolio-card__tag">Wedding Planner, Event Venue, DJ — 5 templates</div>
+          </div>
+        </div>
+
+        <!-- Photography -->
+        <div class="portfolio-card" data-category="portfolio" data-animate>
+          <div class="portfolio-card__preview">
+            <img src="./images/portfolio-photography.jpg" alt="Photography portfolio website template" loading="lazy">
+            <div class="portfolio-card__overlay">
+              <span class="btn btn--outline" style="pointer-events:none; border-color: rgba(255,255,255,0.3); color: #fff;">Coming Soon</span>
+            </div>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__meta">
+              <div class="portfolio-card__niche">Portfolio & Personal</div>
+              <span class="badge badge--coming-soon">Coming Soon</span>
+            </div>
+            <div class="portfolio-card__name">Photography Portfolio</div>
+            <div class="portfolio-card__tag">Photographer, Videographer, Creative — 6 templates</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- More niches info -->
+      <div style="text-align: center; margin-top: var(--space-12); padding: var(--space-8); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-xl);" data-animate>
+        <h3 style="font-family: var(--font-display); font-size: var(--text-lg); font-weight: 700; margin-bottom: var(--space-3);">50+ More Niches Available</h3>
+        <p style="font-size: var(--text-sm); color: var(--color-text-muted); max-width: 600px; margin-inline: auto; margin-bottom: var(--space-6); line-height: 1.7;">
+          Education, E-Commerce, Insurance, Consulting, Beauty & Barber, Cleaning Services, Construction, Auto Repair, Pet Care, Non-Profit, Church, Accounting, and many more. Don't see your industry? We'll build a custom template for you.
+        </p>
+        <div style="display: flex; gap: var(--space-4); justify-content: center; flex-wrap: wrap;">
+          <a href="pricing.html" class="btn btn--primary">Get Started — From $250</a>
+          <a href="contact.html" class="btn btn--outline">Request Custom Template</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="./" class="header__logo" aria-label="TechSites A.I">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="28" height="28" rx="6" stroke="currentColor" stroke-width="2"/>
+              <path d="M8 10h16M8 10v4l6 4-6 4v0" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="22" cy="22" r="3" fill="var(--color-primary)" opacity="0.7"/>
+            </svg>
+            <span class="header__logo-text">Tech<span>Sites</span>.ai</span>
+          </a>
+          <p class="footer__brand-desc">Professional websites built with AI precision. 150+ templates, global hosting, delivered in 24 hours.</p>
+        </div>
+        <div class="footer__links">
+          <div class="footer__col">
+            <h4 class="footer__col-title">Services</h4>
+            <ul role="list">
+              <li><a href="services.html">Web Design</a></li>
+              <li><a href="services.html">SEO Content</a></li>
+              <li><a href="services.html">Marketing</a></li>
+              <li><a href="portfolio.html">Templates</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4 class="footer__col-title">Company</h4>
+            <ul role="list">
+              <li><a href="process.html">How It Works</a></li>
+              <li><a href="pricing.html">Pricing</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="https://hub.techsites.ai">Admin Panel</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4 class="footer__col-title">Products</h4>
+            <ul role="list">
+              <li><a href="https://seocontent.saas.tips" target="_blank" rel="noopener noreferrer">SEOContent.ai</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 TechSites A.I. All rights reserved.</span>
+        <span>Hosted on Cloudflare &middot; Powered by AI</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./shared.js"></script>
+  <script>
+    // Portfolio Filter
+    (function() {
+      const filters = document.querySelectorAll('.filter-btn');
+      const cards = document.querySelectorAll('.portfolio-card');
+      const grid = document.getElementById('portfolioGrid');
+
+      filters.forEach(btn => {
+        btn.addEventListener('click', () => {
+          // Update active state
+          filters.forEach(f => f.classList.remove('active'));
+          btn.classList.add('active');
+
+          const filter = btn.dataset.filter;
+
+          cards.forEach((card, index) => {
+            const category = card.dataset.category;
+            const shouldShow = filter === 'all' || category === filter;
+
+            if (shouldShow) {
+              card.classList.remove('hide');
+              card.classList.add('fade-in');
+              card.style.animationDelay = `${index * 60}ms`;
+            } else {
+              card.classList.add('hide');
+              card.classList.remove('fade-in');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
